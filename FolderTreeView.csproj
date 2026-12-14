@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net11.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <!-- Per-monitor (V2) DPI awareness so the window rescales when moved between screens with different scaling. -->
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <AssemblyTitle>Folder Tree View</AssemblyTitle>
+    <Product>FolderTreeView</Product>
+  </PropertyGroup>
+
+</Project>
